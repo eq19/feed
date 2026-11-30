@@ -34,23 +34,16 @@ runs:
       if: ${{ env.JOBS_ID == 1 }}
       id: addition
       with:
-        hub_password: ${{ inputs.docker_hub_password }}
-        hub_token: ${{ inputs.docker_hub_token }}
         credentials: ${{ inputs.credentials }}
         action_path: ${{ github.action_path }}
         image_name: ${{ github.action_repository }}
+        hub_token: ${{ inputs.docker_hub_token }}
+        hub_password: ${{ inputs.docker_hub_password }}
 
     - name: Profiling Feedback
       uses: eq19/eq19/.github/actions/2-multiplication/2-feed@v2
       if: ${{ env.JOBS_ID == 2 }}
       id: multiplication
       with:
-        token: ${{ inputs.token }}
-        chat_id: ${{ inputs.chat_id }}
-        bot_token: ${{ inputs.bot_token }}
-        logs_token: ${{ inputs.logs_token }}
-        live_token: ${{ inputs.live_token }}
-        image_name: ${{ inputs.image_name }}
         action_path: ${{ github.action_path }}
-        hub_token: ${{ inputs.docker_hub_token }} 
-        hub_username: ${{ inputs.docker_hub_username }}
+        image_name: ${{ github.action_repository }}
