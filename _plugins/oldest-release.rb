@@ -13,7 +13,7 @@ Jekyll::Hooks.register :site, :post_read do |site|
   request = Net::HTTP::Get.new(uri)
   request["Accept"] = "application/vnd.github+json"
   request["User-Agent"] = "Jekyll"
-  request["Authorization"] = "Bearer #{ENV["GITHUB_TOKEN"]}" if ENV["GITHUB_TOKEN"]
+  request["Authorization"] = "Bearer #{ENV["JEKYLL_GITHUB_TOKEN"]}" if ENV["JEKYLL_GITHUB_TOKEN"]
 
   response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: true) do |http|
     http.request(request)
