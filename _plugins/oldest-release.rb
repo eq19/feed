@@ -5,7 +5,7 @@ require "uri"
 
 Jekyll::Hooks.register :site, :post_read do |site|
   repo = site.config.dig("github", "repository")
-  repo ||= ENV["GITHUB_REPOSITORY"]
+  repo ||= ENV["TARGET_REPOSITORY"]
 
   next unless repo
 
