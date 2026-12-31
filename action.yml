@@ -45,5 +45,4 @@ runs:
       if: ${{ env.JOBS_ID == 2 }}
       id: multiplication
       with:
-        action_path: ${{ github.action_path }}
         image_name: ${{ github.action_repository }}
