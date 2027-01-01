@@ -27,8 +27,8 @@ $RECYCLE.BIN/
 
 
 # jekyll
-#.sass-cache
-#.jekyll-cache
+.sass-cache
+.jekyll-cache
 #.jekyll-metadata
 
 
@@ -36,6 +36,7 @@ $RECYCLE.BIN/
 *.gem
 vendor/
 .bundle/
+action.yml
 Gemfile.lock
 
 
