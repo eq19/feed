@@ -54,10 +54,10 @@ gha-creds-*.json
 
 
 # build
-#.env
-#.github
-#.devcontainer/
-#.devcontainer.json
+.env
+.github
+.devcontainer/
+.devcontainer.json
 
 
 # action
