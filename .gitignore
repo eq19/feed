@@ -36,7 +36,6 @@ $RECYCLE.BIN/
 *.gem
 vendor/
 .bundle/
-action.yml
 Gemfile.lock
 
 
@@ -62,7 +61,7 @@ gha-creds-*.json
 
 
 # action
-#action.yml
+action.yml
 action.changelog.md
 
 
